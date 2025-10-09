@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="mosqueGradientLarge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#66BB6A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="domeGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#81C784;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4CAF50;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="crescentGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA000;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+  
+  <!-- Main dome -->
+  <ellipse cx="100" cy="90" rx="50" ry="30" fill="url(#domeGradient)" stroke="#1B5E20" stroke-width="2"/>
+  
+  <!-- Crescent moon on top of dome -->
+  <path d="M 95 60 Q 105 45 115 60 Q 105 65 95 60" fill="url(#crescentGradient)" stroke="#FF8F00" stroke-width="1"/>
+  <circle cx="110" cy="55" r="2" fill="#FFD700"/>
+  
+  <!-- Main building -->
+  <rect x="60" y="90" width="80" height="70" fill="url(#mosqueGradientLarge)" stroke="#1B5E20" stroke-width="2"/>
+  
+  <!-- Entrance arch -->
+  <path d="M 75 120 Q 100 95 125 120 L 125 160 L 75 160 Z" fill="#FFFFFF" stroke="#1B5E20" stroke-width="2"/>
+  
+  <!-- Inner arch decoration -->
+  <path d="M 80 125 Q 100 105 120 125 L 120 155 L 80 155 Z" fill="rgba(76,175,80,0.2)" stroke="#4CAF50" stroke-width="1"/>
+  
+  <!-- Left minaret -->
+  <rect x="35" y="70" width="12" height="60" fill="url(#mosqueGradientLarge)" stroke="#1B5E20" stroke-width="2"/>
+  <ellipse cx="41" cy="70" rx="6" ry="4" fill="url(#domeGradient)" stroke="#1B5E20" stroke-width="1"/>
+  <path d="M 38 66 Q 41 58 44 66 Q 41 68 38 66" fill="url(#crescentGradient)" stroke="#FF8F00" stroke-width="0.5"/>
+  
+  <!-- Right minaret -->
+  <rect x="153" y="70" width="12" height="60" fill="url(#mosqueGradientLarge)" stroke="#1B5E20" stroke-width="2"/>
+  <ellipse cx="159" cy="70" rx="6" ry="4" fill="url(#domeGradient)" stroke="#1B5E20" stroke-width="1"/>
+  <path d="M 156 66 Q 159 58 162 66 Q 159 68 156 66" fill="url(#crescentGradient)" stroke="#FF8F00" stroke-width="0.5"/>
+  
+  <!-- Door -->
+  <rect x="95" y="140" width="10" height="20" fill="#8D6E63" stroke="#5D4037" stroke-width="1"/>
+  <circle cx="100" cy="150" r="1" fill="#FFD700"/>
+  
+  <!-- Windows -->
+  <circle cx="85" cy="110" r="3" fill="#81C784" stroke="#4CAF50" stroke-width="1"/>
+  <circle cx="115" cy="110" r="3" fill="#81C784" stroke="#4CAF50" stroke-width="1"/>
+  
+  <!-- Decorative patterns -->
+  <rect x="65" y="95" width="70" height="2" fill="rgba(255,255,255,0.3)"/>
+  <rect x="65" y="100" width="70" height="1" fill="rgba(255,255,255,0.2)"/>
+  
+  <!-- Stars decoration around -->
+  <path d="M 50 50 L 52 54 L 56 54 L 53 57 L 54 61 L 50 59 L 46 61 L 47 57 L 44 54 L 48 54 Z" fill="#FFD700" opacity="0.7"/>
+  <path d="M 150 50 L 152 54 L 156 54 L 153 57 L 154 61 L 150 59 L 146 61 L 147 57 L 144 54 L 148 54 Z" fill="#FFD700" opacity="0.7"/>
+  <path d="M 40 140 L 42 144 L 46 144 L 43 147 L 44 151 L 40 149 L 36 151 L 37 147 L 34 144 L 38 144 Z" fill="#FFD700" opacity="0.5"/>
+  <path d="M 160 140 L 162 144 L 166 144 L 163 147 L 164 151 L 160 149 L 156 151 L 157 147 L 154 144 L 158 144 Z" fill="#FFD700" opacity="0.5"/>
+</svg>

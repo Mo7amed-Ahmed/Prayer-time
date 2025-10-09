@@ -1,85 +1,427 @@
-*{
-    margin: 0;
-    padding: 0;
+* {
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
-
-}
-html{
-    direction: rtl;
-}
-section{
-    padding: 50px 140px ;
-    background-image: url(/017_zahir01.jpg);
-    background-position: center;
-    min-height: 100vh;
-    color: white;
-    background-size: cover;
-
-}
-.cont
-{
-    transition: 0.7s;
-border-radius: 10px;
-box-shadow: 2px 0 15px;
-    width: 450px;
-    backdrop-filter: blur(4px);
-    height: 500px;
-    background: #332a224e;
-    padding: 30px 20px ;
 }
 
-.cont:hover
-{
-transform: scale(1.08);
-
-} 
-
-.top 
-{
-    border-bottom: 2px solid rgb(44, 54, 33);
-padding-left: 10px;    
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding-bottom: 40px;
-    margin-bottom: 40px;
-    
-
-}
-.city, .data
-{
-    font-size: 20px;
-    padding: 10px;
-
-}
-.city select
-{
-    width: 150px;
-    height: 5vh;
-    border-radius: 15px;
-    outline:none;
-    font-size: 22px;
-}   
-
-.prayer
-{
-    border-radius: 20px;
-    padding: 5px 25px;
-    font-size: 25px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-background: rgb(95, 93, 63);
-margin-bottom: 20px;
-border: 1px solid rgb(218, 203, 203) ;
+html {
+  direction: rtl;
 }
 
-.tt
-{ 
+section {
+  padding: 50px 140px;
+  background-image: url(/017_zahir01.jpg);
+  background-position: center;
+  min-height: 100vh;
+  color: white;
+  background-size: cover;
+}
 
-    font-size: 40px;
+.cont {
+  transition: 0.7s;
+  border-radius: 10px;
+  box-shadow: 2px 0 15px;
+  width: 450px;
+  backdrop-filter: blur(4px);
+  height: 500px;
+  background: #332a224e;
+  padding: 30px 20px;
+}
+
+.cont:hover {
+  transform: scale(1.08);
+}
+
+.top {
+  border-bottom: 2px solid rgb(44, 54, 33);
+  padding-left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 40px;
+  margin-bottom: 40px;
+}
+
+.city,
+.data {
+  font-size: 20px;
+  padding: 10px;
+}
+
+.city select {
+  width: 150px;
+  height: 5vh;
+  border-radius: 15px;
+  outline: none;
+  font-size: 22px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-family: inherit;
+  padding: 0 10px;
+}
+
+.city select:hover {
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.city select:focus {
+  border-color: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2);
+}
+
+.city select option {
+  background: rgba(51, 42, 34, 0.9);
+  color: white;
+  padding: 8px;
+  font-size: 18px;
+  border: none;
+}
+
+.prayer {
+  border-radius: 20px;
+  padding: 5px 25px;
+  font-size: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgb(95, 93, 63);
+  margin-bottom: 20px;
+  border: 1px solid rgb(218, 203, 203);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Next Prayer Styling */
+
+.next-prayer {
+  background: rgb(95, 93, 63);
+  border: 1px solid rgb(218, 203, 203);
+  position: relative;
+}
+
+.next-prayer::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  right: -5px;
+  bottom: -5px;
+  border-radius: 25px;
+  background: linear-gradient(
+    45deg,
+    rgba(0, 191, 255, 0.8),
+    transparent,
+    transparent,
+    rgba(30, 144, 255, 0.8)
+  );
+  animation: movingGlow 3s linear infinite;
+  z-index: -1;
+}
+
+@keyframes movingGlow {
+  0% {
+    background: linear-gradient(
+      45deg,
+      rgba(141, 155, 160, 0.8),
+      transparent,
+      transparent,
+      transparent
+    );
+    box-shadow: -10px -10px 20px rgba(222, 139, 31, 0.6);
+  }
+  25% {
+    background: linear-gradient(
+      135deg,
+      transparent,
+      rgba(201, 214, 212, 0.943),
+      transparent,
+      transparent
+    );
+    box-shadow: 10px -10px 20px rgba(0, 191, 255, 0.6);
+  }
+  50% {
+    background: linear-gradient(
+      225deg,
+      transparent,
+      transparent,
+      rgba(201, 214, 212, 0.943),
+      transparent
+    );
+    box-shadow: 10px 10px 20px rgba(255, 255, 255, 0.6);
+  }
+  75% {
+    background: linear-gradient(
+      315deg,
+      transparent,
+      transparent,
+      transparent,
+      rgba(186, 189, 191, 0.8)
+    );
+    box-shadow: -10px 10px 20px rgba(250, 250, 250, 0.6);
+  }
+  100% {
+    background: linear-gradient(
+      45deg,
+      rgba(201, 214, 212, 0.943),
+      transparent,
+      transparent,
+      transparent
+    );
+    box-shadow: -10px -10px 20px rgba(228, 228, 228, 0.6);
+  }
+}
+
+/* Prayer Indicators */
+
+.next-indicator,
+.current-indicator {
+  position: absolute;
+  top: -8px;
+  right: 15px;
+  padding: 6px 8px;
+  border-radius: 50%;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(5px);
+  animation: indicatorGlow 2s ease-in-out infinite;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes indicatorGlow {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+  }
+}
+
+.tt {
+  font-size: 45px;
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 700;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+  background: linear-gradient(45deg, #ffffff, #f0f0f0, #ffffff);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: titleGlow 3s ease-in-out infinite;
+  position: relative;
+  letter-spacing: 2px;
+}
+
+@keyframes titleGlow {
+  0%,
+  100% {
+    background-position: 0% 50%;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+  }
+  50% {
+    background-position: 100% 50%;
+    text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.9),
+      0 0 20px rgba(255, 255, 255, 0.3);
+  }
+}
+
+.tt::before {
+  content: "🕌";
+  position: absolute;
+  left: -60px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 35px;
+  animation: float 2s ease-in-out infinite;
+}
+
+.tt::after {
+  content: "🕌";
+  position: absolute;
+  right: -60px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 35px;
+  animation: float 2s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(-50%) translateX(0);
+  }
+  50% {
+    transform: translateY(-50%) translateX(5px);
+  }
+}
+
+/* Loading States */
+
+.loading-container {
+  text-align: center;
+  padding: 40px 20px;
+  color: #fff;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid rgba(169, 165, 193, 0.238);
+  border-top: 4px solid #abcad4;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.loading-container h3 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 15px;
+  opacity: 0.2;
+}
+
+/* Error States */
+
+.error-container {
+  text-align: center;
+  padding: 30px 20px;
+  color: #fff;
+  background: rgba(255, 107, 107, 0.1);
+  border: 1px solid rgba(255, 107, 107, 0.3);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.error-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.error-container h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #ffcdd2;
+}
+
+.retry-button {
+  background: linear-gradient(135deg, #4caf50, #45a049);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.retry-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+  background: linear-gradient(135deg, #45a049, #4caf50);
+}
+
+.retry-button:active {
+  transform: translateY(0);
+}
+
+.retry-button span {
+  animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  section {
+    padding: 30px 20px;
+  }
+  .cont {
+    width: 95%;
+    max-width: 400px;
+    padding: 25px 20px;
+  }
+  .top {
+    flex-direction: column;
+    gap: 20px;
     text-align: center;
-
+  }
+  .city select {
+    width: 200px;
+  }
+  .tt {
+    font-size: 32px;
+  }
+  .prayer {
+    font-size: 18px;
+    padding: 15px 20px;
+  }
 }
 
-
+@media (max-width: 480px) {
+  .cont {
+    width: 100%;
+    margin: 0 10px;
+  }
+  .city select {
+    width: 180px;
+    font-size: 16px;
+  }
+  .tt {
+    font-size: 28px;
+  }
+  .prayer {
+    font-size: 16px;
+    padding: 12px 15px;
+  }
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <pattern id="mosquePattern" x="0" y="0" width="32" height="32" patternUnits="userSpaceOnUse">
+      <image href="/mosqueislamicislamicbackground.jpg" x="0" y="0" width="32" height="32" opacity="0.4"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background circle with image -->
+  <circle cx="16" cy="16" r="15" fill="url(#mosquePattern)" stroke="#2E8B57" stroke-width="1"/>
+  
+  <!-- Main dome -->
+  <ellipse cx="16" cy="14" rx="8" ry="5" fill="#2E8B57" stroke="#1F5F3F" stroke-width="1"/>
+  
+  <!-- Crescent on top of dome -->
+  <path d="M 15 9 Q 16 7 17 9 Q 16 10 15 9" fill="#FFD700" stroke="#DAA520" stroke-width="0.5"/>
+  
+  <!-- Main building -->
+  <rect x="10" y="14" width="12" height="10" fill="#8FBC8F" stroke="#556B2F" stroke-width="1"/>
+  
+  <!-- Central arch/door -->
+  <path d="M 13 24 L 13 19 Q 16 16 19 19 L 19 24 Z" fill="#2F4F2F" stroke="#1C3A1C" stroke-width="0.5"/>
+  
+  <!-- Left minaret -->
+  <rect x="7" y="11" width="2" height="9" fill="#8FBC8F" stroke="#556B2F" stroke-width="0.5"/>
+  <ellipse cx="8" cy="11" rx="1.5" ry="1" fill="#2E8B57" stroke="#1F5F3F" stroke-width="0.5"/>
+  
+  <!-- Right minaret -->
+  <rect x="23" y="11" width="2" height="9" fill="#8FBC8F" stroke="#556B2F" stroke-width="0.5"/>
+  <ellipse cx="24" cy="11" rx="1.5" ry="1" fill="#2E8B57" stroke="#1F5F3F" stroke-width="0.5"/>
+  
+  <!-- Windows -->
+  <circle cx="13" cy="17" r="1" fill="#2F4F2F"/>
+  <circle cx="19" cy="17" r="1" fill="#2F4F2F"/>
+</svg>
